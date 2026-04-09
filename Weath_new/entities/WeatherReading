@@ -1,0 +1,48 @@
+{
+  "name": "WeatherReading",
+  "type": "object",
+  "properties": {
+    "city": {
+      "type": "string",
+      "description": "City name in Altai Krai"
+    },
+    "temperature": {
+      "type": "number",
+      "description": "Temperature in Celsius"
+    },
+    "humidity": {
+      "type": "number",
+      "description": "Humidity percentage"
+    },
+    "pressure": {
+      "type": "number",
+      "description": "Atmospheric pressure in hPa"
+    },
+    "wind_speed": {
+      "type": "number",
+      "description": "Wind speed in m/s"
+    },
+    "wind_direction": {
+      "type": "number",
+      "description": "Wind direction in degrees"
+    },
+    "description": {
+      "type": "string",
+      "description": "Weather description"
+    },
+    "icon": {
+      "type": "string",
+      "description": "Weather icon code"
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When the reading was taken"
+    }
+  },
+  "required": [
+    "city",
+    "temperature",
+    "timestamp"
+  ]
+}
